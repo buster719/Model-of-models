@@ -1,0 +1,19 @@
+data:
+  events_path: outputs/events.jsonl
+  metadata_path: outputs/metadata.json
+  trajectory_path: outputs/trajectory.npz
+training:
+  epochs: 8
+  lr: 0.001
+  hidden_dim: 96
+  output_dir: outputs/runs/neural_ode
+loss:
+  lambda_smooth: 0.02
+  lambda_consistency: 0.0
+  lambda_sparse: 0.005
+  lambda_e_align: 0.05
+  beta_e: 0.35
+  beta_u: 1.5
+  u_mode: rolling
+  u_window: 25
+  u_margin: 0.05

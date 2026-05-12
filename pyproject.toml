@@ -1,0 +1,20 @@
+[project]
+name = "mom-phase1"
+version = "0.1.0"
+description = "Minimal MoM Phase 1 self-boundary field experimental bench."
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24",
+  "torch>=2.1",
+  "matplotlib>=3.7",
+  "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+mujoco = ["mujoco>=3.1"]
+ode = ["torchdiffeq>=0.2.3"]
+lnn = ["ncps>=0.0.7"]
+
+[tool.setuptools.packages.find]
+include = ["mom*"]
+

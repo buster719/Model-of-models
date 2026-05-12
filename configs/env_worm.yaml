@@ -1,0 +1,41 @@
+env:
+  dt: 0.01
+  duration: 8.0
+  seed: 7
+  segments: 6
+  taxels_per_segment: 4
+  action_frequency_hz: 50
+  touch_frequency_hz: 73
+  proprio_frequency_hz: 100
+  force_frequency_hz: 60
+  contact_frequency_hz: 60
+  output_dir: outputs
+
+worm:
+  segment_length: 0.18
+  segment_radius: 0.045
+  root_free: true
+  joint_stiffness: 0.35
+  joint_damping: 0.08
+  mass_scale: 1.0
+
+policy:
+  name: peristaltic_crawl
+  amplitude: 0.9
+  frequency_hz: 1.1
+  phase_lag: 0.85
+  noise_std: 0.05
+  locomotion_force: 5.0
+  locomotion_speed: 0.045
+  kinematic_advance: false
+
+perturbations:
+  enabled: true
+  count: 6
+  min_force: 0.5
+  max_force: 2.0
+  duration: 0.12
+
+tool:
+  enabled: false
+  length: 0.35

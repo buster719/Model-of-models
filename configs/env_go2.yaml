@@ -1,0 +1,31 @@
+env:
+  dt: 0.01
+  duration: 8.0
+  seed: 7
+  output_dir: outputs_go2
+  action_frequency_hz: 50
+  proprio_frequency_hz: 100
+  contact_frequency_hz: 100
+
+go2:
+  menagerie_path: ~/.cache/mom_phase1/mujoco_menagerie/unitree_go2/scene.xml
+  settle_steps: 50
+  body_parts: [base, FL, FR, RL, RR]
+
+policy:
+  name: scripted_trot
+  frequency_hz: 1.4
+  hip_abduction: 0.05
+  thigh_amplitude: 0.35
+  calf_amplitude: 0.55
+  locomotion_speed: 0.12
+  kinematic_advance: false
+  kp: 22.0
+  kd: 1.2
+
+perturbations:
+  enabled: true
+  count: 6
+  min_force: 5.0
+  max_force: 18.0
+  duration: 0.10
